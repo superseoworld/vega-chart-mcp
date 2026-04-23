@@ -1,0 +1,48 @@
+{
+  "name": "vega-chart-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for generating line and bar charts as SVG using Vega-Lite. No external services, no native dependencies.",
+  "type": "module",
+  "bin": {
+    "vega-chart-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "chart",
+    "vega",
+    "vega-lite",
+    "line-chart",
+    "bar-chart",
+    "visualization",
+    "model-context-protocol"
+  ],
+  "author": "Thomas Wawra",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/superseoworld/expert-builder.git",
+    "directory": "mcp-chart-server"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "vega": "^5.30.0",
+    "vega-lite": "^5.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.19.3",
+    "typescript": "~5.8.3"
+  }
+}
